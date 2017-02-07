@@ -2,7 +2,7 @@
 以下的网页将帮助你开始使用CNTK
 * 安装CNTK到你的机器上
 * 指南、例子等
-* 1. Try the tutorials on Azure Notebooks with pre-installed CNTK 
+* * 1. Try the tutorials on Azure Notebooks with pre-installed CNTK 
 * CNTK库提供的APIs The CNTK Library APIs 
 * * 如何从python访问CNTK。Using CNTK from Python
 * * 如何从C++访问CNTK。 Using CNTK from C++
