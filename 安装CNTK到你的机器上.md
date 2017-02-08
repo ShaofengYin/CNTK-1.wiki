@@ -25,3 +25,26 @@ You can install the complete source code of CNTK and build the binaries on your 
        3)但是在安装Anaconda后，会执行从 https://api.anaconda.org 更新，依然奇慢无比，不晓得如何解决。<br>
        4)设置conda更新源来解决更新慢的问题：<br>
 `conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/`
+
+`Do you want to continue? (y/n)`
+`y`
+`Performing download operations`
+`Download operations finished`
+
+`Performing install operations`
+`Setup/Update of CNTK Wheel 35 environment. Please be patient....`
+`Processing c:\cntk\2-0-beta10-64-gpu\cntk\cntk\python\cntk-2.0.beta10.0-cp35-cp35m-win_amd64.whl`
+`Installing collected packages: cntk`
+`Successfully installed cntk-2.0.beta10.0`
+`Install operations finished`
+
+
+
+`CNTK v2 Python install complete.`
+
+`To activate the CNTK Python environment and set the PATH to include CNTK, start a command shell and run`
+   `C:\cntk\2-0-beta10-64-gpu\cntk\scripts\cntkpy35.bat`
+
+`Please checkout tutorials and examples here:`
+   `C:\cntk\2-0-beta10-64-gpu\cntk\Tutorials`
+   `C:\cntk\2-0-beta10-64-gpu\cntk\Examples`
