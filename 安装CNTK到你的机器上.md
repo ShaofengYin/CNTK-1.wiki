@@ -22,4 +22,6 @@ You can install the complete source code of CNTK and build the binaries on your 
 **注意：**<br>
        1）在微软提供的说明中，首先是按照测试模式运行，没有给 -execute 参数，因此不会真实执行安装过程，执行完成会提示：因为没有执行标志，文件没有创建，确定安装时注意加上 **-execute**<br>
        2）安装过程会从Anaconda国外网站下载，速度会超级慢，甚至会失败，可以先从国内镜像站下载好([Anaconda3-4.1.1-Windows-x86_64.exe](https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-4.1.1-Windows-x86_64.exe))，并复制到\installCache目录下<br>
-       3)但是在安装Anaconda后，会执行从 https://api.anaconda.org 更新，依然奇慢无比，不晓得如何解决。
+       3)但是在安装Anaconda后，会执行从 https://api.anaconda.org 更新，依然奇慢无比，不晓得如何解决。<br>
+       4)设置conda更新源来解决更新慢的问题：<br>
+`conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/`
