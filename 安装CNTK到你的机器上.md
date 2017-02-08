@@ -25,26 +25,56 @@ You can install the complete source code of CNTK and build the binaries on your 
        3)但是在安装Anaconda后，会执行从 https://api.anaconda.org 更新，依然奇慢无比，不晓得如何解决。<br>
        4)设置conda更新源来解决更新慢的问题：<br>
 `conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/`
-
-`Do you want to continue? (y/n)`
-`y`
-`Performing download operations`
-`Download operations finished`
-
-`Performing install operations`
-`Setup/Update of CNTK Wheel 35 environment. Please be patient....`
-`Processing c:\cntk\2-0-beta10-64-gpu\cntk\cntk\python\cntk-2.0.beta10.0-cp35-cp35m-win_amd64.whl`
-`Installing collected packages: cntk`
-`Successfully installed cntk-2.0.beta10.0`
-`Install operations finished`
+**下面是执行过程：**
+***
+PS C:\Users\ysf> cd C:\cntk\2-0-beta10-64-gpu\cntk\Scripts\install\windows\
+PS C:\cntk\2-0-beta10-64-gpu\cntk\Scripts\install\windows> .\install.ps1 -Execute
 
 
+This script will setup the CNTK prequisites and the CNTK Python environment onto the machine.
+More help is given by calling 'get-help .\install.ps1' in your powershell environment.
 
-`CNTK v2 Python install complete.`
+The script will analyse your machine and will determine which components are required.
+The required components will be downloaded in [C:\cntk\2-0-beta10-64-gpu\cntk\Scripts\install\windows\InstallCache]
+Repeated operation of this script will reuse already downloaded components.
 
-`To activate the CNTK Python environment and set the PATH to include CNTK, start a command shell and run`
-   `C:\cntk\2-0-beta10-64-gpu\cntk\scripts\cntkpy35.bat`
+ - If required VS2015 Runtime will be installed
+ - If required MSMPI will be installed
+ - Anaconda3 will be installed into [C:\local\Anaconda3-4.1.1-Windows-x86_64]
+ - A CNTK-PY35 environment will be created or updated in [C:\local\Anaconda3-4.1.1-Windows-x86_64\envs]
+ - CNTK will be installed or updated in the CNTK-PY35 environment
 
-`Please checkout tutorials and examples here:`
-   `C:\cntk\2-0-beta10-64-gpu\cntk\Tutorials`
-   `C:\cntk\2-0-beta10-64-gpu\cntk\Examples`
+
+1 - I agree and want to continue
+Q - Quit the installation process
+
+1
+Determining Operations to perform. This will take a moment...
+
+The following operations will be performed:
+ * Setup CNTK PythonEnvironment 35
+ * Setup/Update CNTK Wheel 35
+ * Create CNTKPY batch file
+
+Do you want to continue? (y/n)
+y
+Performing download operations
+Download operations finished
+
+Performing install operations
+Setup/Update of CNTK Wheel 35 environment. Please be patient....
+Processing c:\cntk\2-0-beta10-64-gpu\cntk\cntk\python\cntk-2.0.beta10.0-cp35-cp35m-win_amd64.whl
+Installing collected packages: cntk
+Successfully installed cntk-2.0.beta10.0
+Install operations finished
+
+
+
+CNTK v2 Python install complete.
+
+To activate the CNTK Python environment and set the PATH to include CNTK, start a command shell and run
+   C:\cntk\2-0-beta10-64-gpu\cntk\scripts\cntkpy35.bat
+
+Please checkout tutorials and examples here:
+   C:\cntk\2-0-beta10-64-gpu\cntk\Tutorials
+   C:\cntk\2-0-beta10-64-gpu\cntk\Examples
